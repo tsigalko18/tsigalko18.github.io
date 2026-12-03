@@ -460,6 +460,9 @@ ninja.data = [{
           section: "News",},{id: "news-man-technologist-i-joined-the-pc-of-issta-2027-research-track-have-a-look-at-the-cfp-and-consider-submitting-your-research",
           title: ':man_technologist: I joined the PC of ISSTA 2027 (Research track)! Have a look...',
           description: "",
+          section: "News",},{id: "news-man-technologist-i-joined-the-pc-of-ase-2027-research-track-have-a-look-at-the-cfp-and-consider-submitting-your-research",
+          title: ':man_technologist: I joined the PC of ASE 2027 (Research track)! Have a look...',
+          description: "",
           section: "News",},{
         id: 'social-acm',
         title: 'ACM DL',
