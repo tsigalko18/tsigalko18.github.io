@@ -24,6 +24,7 @@ announcements:
   enabled: true # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
   limit: # leave blank to include all the news in the `_news` folder
+  since_year: 2026 # home page shows only news from this year on; the full archive stays at /news/
 
 latest_posts:
   enabled: false
@@ -47,7 +48,7 @@ Current research themes:
 * **Testing LLM-based applications** :speech_balloon: — search-based testing of LLM apps, vision-language models, and in-car conversational assistants [SANER 2026, ESEM 2026, JSS 2026, ITSC 2026]
 * **AI for web testing and code** :globe_with_meridians: — LLM-based page object generation, web element relocalization, code translation, and secure code assessment [ICST 2026a, ICST 2026b, EMSE 2026, ICSEW 2026]
 
-Earlier topics:
+<!-- Earlier topics:
 
 * Grey literature analysis :books: [IST 2025, QUATIC 2023, SOFSEM 2021, ICSTW 2021]
 * Studies of JS bugs :bug: [ICST 2019, STVR 2020]
@@ -57,4 +58,5 @@ Earlier topics:
 * Web test generation :pencil: [ICST 2020, ESEC/FSE 2019]
 * Web test repair :wrench: [FSE 2016, ESEC/FSE 2018]
 * Web test robustness :chains: [JSEP 2016, ICST 2015, SBST 2015, ISSREW 2014, WSE 2013]
-* Web test maintainability :man_mechanic: [SQJ 2017, ICWE 2016, AST 2015]
+* Web test maintainability :man_mechanic: [SQJ 2017, ICWE 2016, AST 2015] -->
+

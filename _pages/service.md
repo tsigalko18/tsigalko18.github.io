@@ -27,7 +27,7 @@ nav_order: 7
 + ACM Transactions on Software Engineering and Methodology
 	+ Member of the [Board of Distinguished Reviewers](https://dl.acm.org/journal/tosem/distinguished-reviewers-board)
 	+ Member of the [Board of Replicated Computational Results Distinguished Reviewers](https://dl.acm.org/journal/tosem/distinguished-reviewers-board)
-	+ [Distinguished Reviewer 2023](assets/pdf/tosem-distinguished-reviewer-stocco.pdf)
+	+ [Distinguished Reviewer 2023](/assets/pdf/tosem-distinguished-reviewer-stocco.pdf)
 + Journal of Systems and Software
 	+ Guest Editor of the Special Issue [Automated Testing and Analysis for Dependable AI-enabled Software and Systems](https://www.sciencedirect.com/journal/journal-of-systems-and-software/about/call-for-papers)
 + Information and Software Technology

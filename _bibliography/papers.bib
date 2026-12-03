@@ -1,4 +1,5 @@
 @inproceedings{2027-Sorokin-ICSE,
+	topics       = {driving},
   code         = {https://github.com/ast-fortiss-tum/simfusion},
   author    = {Lev Sorokin and Berfin Dinler and Alessio Gambi and Andrea Stocco},
   title     = {{SimFusion}: Multi-Fidelity Simulation-based Testing of Automated Driving Systems},
@@ -14,6 +15,7 @@
 }
 
 @misc{2026-Lambertenghi-arxiv,
+	topics       = {driving,studies},
   title        = {The Reality Gap in Automated Driving Systems Testing: Landscape, Challenges, and Research Directions},
   author       = {Stefano Carlo Lambertenghi and Oliver Weißl and Johannes Betz and Andrea Stocco},
   year         = {2026},
@@ -26,6 +28,7 @@
 }
 
 @misc{2026-Weissl-arxiv2,
+	topics       = {llm,dl},
   title        = {Search-Based Testing of Modality Sensitivity in Vision Language Models},
   author       = {Oliver Weißl and Eduardo Breitembach and Andrea Stocco},
   year         = {2026},
@@ -40,6 +43,7 @@
 }
 
 @misc{2026-Pena-arxiv,
+	topics       = {dl},
   title        = {Generative Testing of Automated Speech Recognition Systems},
   author       = {Yanis Xabier Wilbrand Peña and Oliver Weißl and Andrea Stocco},
   year         = {2026},
@@ -54,6 +58,7 @@
 }
 
 @article{2026-Chen-TOSEM,
+	topics       = {dl},
 	code         = {https://github.com/ast-fortiss-tum/DETECT},
       title={Feature-Aware Test Generation for Deep Learning Models}, 
       author={Xingcheng Chen and Oliver Weissl and Andrea Stocco},
@@ -89,6 +94,7 @@ of interpretable and feature-aware testing in improving DL model reliability.}
 }
 
 @misc{2026-Sorokin-STELLARD,
+	topics       = {llm},
     title={Diversity-Guided Search-Based Testing of Large Language Model Applications}, 
     author = {Lev Sorokin and Ivan Vasilev and Ken E. Friedl and Andrea Stocco},
     year={2026},
@@ -120,6 +126,7 @@ ulation offering the best tradeoff.}
 }
 
 @article{2026-Kowalczuk-EMSE,
+	topics       = {llm},
 	code         = {https://github.com/ast-fortiss-tum/llm-code-translation},
 	title = {CodeTransBenchmark: Evaluating LLM-based Code Translation and Repair Across Programming Languages},
     author = {Vera Kowalczuk and Oliver Weißl and Severin Kacianka and Andrea Stocco},
@@ -151,6 +158,7 @@ translation in practice would require models with larger context windows.}
 }
 
 @inproceedings{2026-Chen-ESEM,
+	topics       = {llm,studies},
 	code         = {https://github.com/ast-fortiss-tum/lexcheck},
 	author       = {Xingcheng Chen and Mehmet Besenk and Andrea Stocco},
 	title        = {Explanation-Guided Metamorphic Testing of Specialized Language Models: An Empirical Study},
@@ -170,11 +178,12 @@ Conclusions. The results provide evidence that explanation-guided metamorphic te
 }
 
 @inproceedings{2026-Sorokin-ASE-industry,
+	topics       = {llm,driving},
 	doi          = {10.1145/3832783.3834506},
 	code         = {https://github.com/ast-fortiss-tum/ISU-Test},
 	author       = {Lev Sorokin and Chen Yang and Ken E. Friedl and Andrea Stocco},
 	title        = {Search-based Testing of Vision Language Models for In-Car Scene Understanding},
-	booktitle    = {Proceedings of the 41th IEEE/ACM International Conference on Automated Software Engineering - Industry Showcase Track},
+	booktitle    = {Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering - Industry Showcase Track},
 	series       = {ASE '26 - Industry Showcase Track},
 	publisher    = {IEEE},
 	pdf          = {2026-Sorokin-ASE-industry.pdf},
@@ -206,11 +215,12 @@ higher coverage.}
 }
 
 @inproceedings{2026-Jannussi-ASE-demo,
+	topics       = {driving},
 	doi          = {10.1145/3832783.3834639},
 	code         = {https://github.com/ast-fortiss-tum/cam2sim},
 	author       = {Davide Jannussi and Stefano Carlo Lambertenghi and Constantin Carste and Andrea Stocco},
 	title        = {Cam2Sim: Neural Scenario Reconstruction for Closed-Loop Autonomous Driving Simulation},
-	booktitle    = {Proceedings of the 41th IEEE/ACM International Conference on Automated Software Engineering - Tools and Datasets Track},
+	booktitle    = {Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering - Tools and Datasets Track},
 	series       = {ASE '26 - Tools and Datasets Track},
 	publisher    = {IEEE},
 	pdf          = {2026-Jannussi-ASE-demo.pdf},
@@ -222,10 +232,11 @@ higher coverage.}
 }
 
 @inproceedings{2026-Napolitano-ASE-demo,
+	topics       = {driving},
 	doi          = {10.1145/3832783.3834648},
 	author       = {Manfredi Napolitano and Alessandra Somma and Alessio Gambi and Andrea Stocco and Nicola Mazzocca},
 	title        = {E-CoDrive: A Co-Simulation Framework for Testing Energy-Critical Driving Scenarios},
-	booktitle    = {Proceedings of the 41th IEEE/ACM International Conference on Automated Software Engineering - Tools and Datasets Track},
+	booktitle    = {Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering - Tools and Datasets Track},
 	series       = {ASE '26 - Tools and Datasets Track},
 	publisher    = {IEEE},
 	pdf          = {2026-Napolitano-ASE-demo.pdf},
@@ -233,14 +244,15 @@ higher coverage.}
 	abbr         = {ASE<br>Demo Track},
 	year         = 2026,
 	bibtex_show  = {true},
-	abstract = {Autonomous driving research has largely focused on safety while giving limited attention to non-functional aspects such as energy consumption and sustainability. As Autonomous Electric Vehicles (AEVs) become increasingly common in urban traffic, understanding how complex traffic dynamics influence their energy consumption is paramount to test whether AEVs can complete trips before battery depletion. To support energy-aware scenario-based testing of AEVs, we present \toolname, a framework for reproducible closed-loop driving co-simulations that integrates an energy-\ consumption model, a micro-traffic simulator, and a high-fidelity driving simulator to test AEV software stacks in urban scenarios. This tool paper describes the architecture of \toolname and demonstrates its applicability by testing an Autoware-based AEV stack. Our evaluation shows that varying traffic conditions produce substantial differences in vehicle energy consumption. The artifact is publicly available at \url{https://doi.org/10.6084/m9.figshare.32244783}, and a screencast showing the tool is available at \url{https://youtu.be/yX9fWHqCvgc}.}
+	abstract = {Autonomous driving research has largely focused on safety while giving limited attention to non-functional aspects such as energy consumption and sustainability. As Autonomous Electric Vehicles (AEVs) become increasingly common in urban traffic, understanding how complex traffic dynamics influence their energy consumption is paramount to test whether AEVs can complete trips before battery depletion. To support energy-aware scenario-based testing of AEVs, we present E-CoDrive, a framework for reproducible closed-loop driving co-simulations that integrates an energy-\ consumption model, a micro-traffic simulator, and a high-fidelity driving simulator to test AEV software stacks in urban scenarios. This tool paper describes the architecture of E-CoDrive and demonstrates its applicability by testing an Autoware-based AEV stack. Our evaluation shows that varying traffic conditions produce substantial differences in vehicle energy consumption. The artifact is publicly available at https://doi.org/10.6084/m9.figshare.32244783, and a screencast showing the tool is available at https://youtu.be/yX9fWHqCvgc.}
 }
 
 @inproceedings{2026-Lambertenghi-ASE,
+	topics       = {driving},
 	doi          = {10.1145/3832783.3834418},
 	author       = {Stefano Carlo Lambertenghi and Matthias Weil and Andrea Stocco},
 	title        = {Real-World Perturbation Testing of Autonomous Driving Systems},
-	booktitle    = {Proceedings of the 41th IEEE/ACM International Conference on Automated Software Engineering},
+	booktitle    = {Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering},
 	series       = {ASE '26},
 	publisher    = {IEEE},
 	pdf          = {2026-Lambertenghi-ASE.pdf},
@@ -266,6 +278,7 @@ importance of complementary real-world, system-level evaluation.}
 }
 
 @article{2026-Kluge-EMSE,
+	topics       = {web},
 	doi          = {10.1007/s10664-026-10903-6},
 	code         = {https://github.com/ast-fortiss-tum/web-element-localization-using-similo-like-approaches},
     title={Web Element Relocalization in Evolving Web Applications: A Comparative Analysis and Extension Study}, 
@@ -273,7 +286,7 @@ importance of complementary real-world, system-level evaluation.}
     year={2026},
 	journal      = {Empirical Software Engineering},
 	publisher    = {Springer},
-    url={https://arxiv.org/abs/2505.1642}, 
+    url={https://arxiv.org/abs/2505.16424}, 
 	pdf          = {2026-Kluge-EMSE.pdf},
 	abbr         = {EMSE},
 	bibtex_show  = {true},
@@ -299,10 +312,11 @@ testing scenarios.}
 }
 
 @inproceedings{2026-Negi-ITSC,
+	topics       = {llm,driving},
 	title = {Automated Evaluation of Multi-Turn Dialogues in In-Car Conversational Assistants},
 	author = {Vaishnav Negi and Lev Sorokin and Soroosh Tayebi Arasteh and Andrea Stocco},
     year = {2026},
-	booktitle = {Proceedings of the 29th 29th IEEE International Conference on Intelligent Transportation Systems},
+	booktitle = {Proceedings of the 29th IEEE International Conference on Intelligent Transportation Systems},
 	pdf = {2026-Negi-ITSC.pdf},
 	abbr = {ITSC},
 	bibtex_show = {true},
@@ -327,6 +341,7 @@ of unique failing conversations compared to unguided simulation.}
 }
 
 @article{2026-Habicht-JSS,
+	topics       = {llm,driving},
 	doi          = {10.1016/j.jss.2026.112915},
 	title = {Benchmarking Contextual Understanding for In-Car Conversational Systems}, 
 	author = {Philipp Habicht and Lev Sorokin and Abdullah Saydemir and Ken E. Friedl and Andrea Stocco},
@@ -340,6 +355,7 @@ of unique failing conversations compared to unguided simulation.}
 }
 
 @inproceedings{2026-Kanaththage-ICST,
+	topics       = {web},
 	doi          = {10.1109/icst69053.2026.00056},
 	code         = {https://github.com/ast-fortiss-tum/near-duplicate-detection-siamese-networks},
   	author    = {Kasun Kanaththage and Luigi Libero Lucio Starace and Matteo Biagiola and Paolo Tonella and Andrea Stocco},
@@ -373,6 +389,7 @@ achieve higher code coverage, with improvements ranging from
 }
 
 @inproceedings{2026-Karagoz-ICST,
+	topics       = {web,llm},
 	doi          = {10.1109/icst69053.2026.00055},
 	code         = {https://github.com/ast-fortiss-tum/page-objects-generation-with-llms},
   	author    = {Bet\"ul Karag\"oz and Filippo Ricca and Matteo Biagiola and Andrea Stocco},
@@ -389,6 +406,7 @@ achieve higher code coverage, with improvements ranging from
 }
 
 @article{2026-Sorokin-EMSE,
+	topics       = {driving},
 	doi          = {10.1007/s10664-026-10821-7},
 	code         = {https://github.com/ast-fortiss-tum/MultiSim},
 	title        = {Simulator Ensembles for Trustworthy Autonomous Driving Systems Testing},
@@ -409,6 +427,7 @@ achieve higher code coverage, with improvements ranging from
 }
 
 @article{2026-Guo-OJ-ITS,
+	topics       = {driving,llm,studies},
 	doi          = {10.1109/ojits.2026.3660686},
       title={Foundation Models in Autonomous Driving: A Survey on Scenario Generation and Scenario Analysis}, 
       author={Yuan Gao and Mattia Piccinini and Yuchen Zhang and Dingrui Wang and Korbinian Moller and Roberto Brusnicki and Baha Zarrouki and Alessio Gambi and Jan Frederik Totz and Kai Storms and Steven Peters and Andrea Stocco and Bassam Alrifaee and Marco Pavone and Johannes Betz},
@@ -450,6 +469,7 @@ GitHub.com/TUM-AVS/FM-for-Scenario-Generation-Analysis.}
 }
 
 @article{2026-Chen-EMSE,
+	topics       = {dl},
 	doi          = {10.1007/s10664-025-10792-1},
 	code         = {https://github.com/ast-fortiss-tum/XMutant},
 	title        = {{XMutant: XAI-based Fuzzing for Deep Learning Systems}},
@@ -466,6 +486,7 @@ GitHub.com/TUM-AVS/FM-for-Scenario-Generation-Analysis.}
 }
 
 @misc{2026-Weissl-arXiv,
+	topics       = {dl},
     title={HyperNet-Adaptation for Diffusion-Based Test Case Generation}, 
     author={Oliver Weißl and Vincenzo Riccio and Severin Kacianka and Andrea Stocco},
     year={2026},
@@ -480,6 +501,7 @@ GitHub.com/TUM-AVS/FM-for-Scenario-Generation-Analysis.}
 }
 
 @inproceedings{2026-Naziri-ICSE,
+	topics       = {driving,monitoring},
 	title        = {Misbehaviour Forecasting for Focused Autonomous Driving Systems Testing},
 	author       = {Molla Mohammad Abid Naziri and Stefano Carlo Lambertenghi and Andrea Stocco and Marcelo d'Amorim},
 	booktitle    = {Proceedings of the 48th International Conference on Software Engineering},
@@ -512,6 +534,7 @@ detection by up to 93.94%.}
 }
 
 @inproceedings{2026-Sorokin-SANER,
+	topics       = {llm},
 	doi          = {10.1109/saner67736.2026.00093},
 	code         = {https://github.com/ast-fortiss-tum/STELLAR},
 	title        = {STELLAR: A Search-Based Testing Framework for Large Language Model Applications},
@@ -552,6 +575,7 @@ than the existing baseline approaches.
 }
 
 @inproceedings{2026-Ali-SANER,
+	topics       = {driving},
 	doi          = {10.1109/saner67736.2026.00041},
 	title        = {Coverage-Guided Road Selection and Prioritization for Efficient Testing in Autonomous Driving Systems},
 	author       = {Qurban Ali and Andrea Stocco and Leonardo Mariani and Oliviero Riganelli},
@@ -589,6 +613,7 @@ scenario diversity and generalizing across different ADAS.}
 }
 
 @inproceedings{2026-Dozono-ICSEW,
+	topics       = {llm,studies},
 	doi          = {10.1145/3786154.3788584},
 	code         = {https://github.com/ast-fortiss-tum/codeguardian},
 	title        = {Large Language Models for Secure Code Assessment: A Multi-Language Empirical Study},
@@ -626,6 +651,7 @@ detecting vulnerabilities.}
 }
 
 @inproceedings{2026-Merabishvili-ICSEW,
+	topics       = {dl},
 	doi          = {10.1145/3786154.3788585},
 	code         = {https://github.com/ast-fortiss-tum/frontier-generation-latent-space-interpolation},
 	title        = {Latent Regularization in Generative Test Input Generation},
@@ -651,6 +677,7 @@ diversity and validity.}
 }
 
 @inproceedings{2025-Lambertenghi-ASE,
+	topics       = {driving},
 	doi          = {10.1109/ase63991.2025.00230},
 	code         = {https://github.com/ast-fortiss-tum/ROS-small-scale-vehicle},
 	author       = {Stefano Carlo Lambertenghi and Mirena Flores Valdez and Andrea Stocco},
@@ -687,6 +714,7 @@ transferable validation of autonomous driving systems.}
 }
 
 @article{2026-Maryam-SCICO,
+	topics       = {dl},
 	doi          = {10.1016/j.scico.2026.103502},
       title={GIFTbench: Generative image fuzz testing benchmark}, 
       author={Maryam and Matteo Biagiola and Andrea Stocco and Vincenzo Riccio},
@@ -700,6 +728,7 @@ transferable validation of autonomous driving systems.}
 }
 
 @article{2026-Leonhard-SCICO,
+	topics       = {driving},
 	doi          = {10.1016/j.scico.2026.103488},
 	code         = {https://github.com/ast-fortiss-tum/perturbation-drive},
       title={PerturbationDrive: A Framework for Perturbation-Based Testing of ADAS}, 
@@ -732,6 +761,7 @@ extensible framework for systematic system-level testing.}
 }
 
 @inproceedings{2025-Giebisch-IV,
+	topics       = {llm,driving},
 	doi          = {10.1109/iv64158.2025.11097480},
 	author       = {Rafael Giebisch and Ken E. Friedl and Lev Sorokin and Andrea Stocco},
 	title        = {Automated Factual Benchmarking for In-Car Conversational Systems using Large Language Models}, 
@@ -768,6 +798,7 @@ regarding their factual correctness.}
 }
 
 @misc{2025-Vekariya-arxiv,
+	topics       = {dl},
       title={Latent Space Class Dispersion: Effective Test Data Quality Assessment for DNNs}, 
       author={Vivek Vekariya and Mojdeh Golagha and Andrea Stocco and Alexander Pretschner},
       year={2025},
@@ -782,6 +813,7 @@ regarding their factual correctness.}
 }
 
 @inproceedings{2025-Baresi-ICSE,
+	topics       = {driving,dl},
 	doi          = {10.1109/icse55347.2025.00206},
 	author       = {Luciano Baresi and Davide Yi Xian Hu and Andrea Stocco and Paolo Tonella},
 	title        = {Efficient Domain Augmentation for Autonomous Driving Testing Using Diffusion Models},
@@ -818,6 +850,7 @@ system failures before real-world testing.}
 }
 
 @inproceedings{2025-Lambertenghi-ICST,
+	topics       = {driving},
 	doi          = {10.1109/icst62969.2025.10988980},
 	code         = {https://github.com/ast-fortiss-tum/perturbation-drive},
 	author       = {Stefano Carlo Lambertenghi and Hannes Leonhard and Andrea Stocco},
@@ -835,6 +868,7 @@ system failures before real-world testing.}
 }
 
 @inproceedings{2025-Maryam-ICST,
+	topics       = {dl},
 	doi          = {10.1109/icst62969.2025.10989043},
 	author       = {Maryam and Matteo Biagiola and Andrea Stocco and Vincenzo Riccio},
 	title        = {Benchmarking Generative AI Models for Deep Learning Test Input Generation},
@@ -870,6 +904,7 @@ number of valid, misclassification-inducing inputs.},
 }
 
 @inproceedings{2025-Ali-ICSEW,
+	topics       = {driving},
 	doi          = {10.1109/deeptest66595.2025.00013},
 	title        = {OpenCat: Improving Interoperability of ADS Testing},
 	author       = {Qurban Ali and Andrea Stocco and Leonardo Mariani and Oliviero Riganelli},
@@ -909,6 +944,7 @@ extensive applications.}
 }
 
 @article{2025-Weissl-TOSEM,
+	topics       = {dl},
 	doi          = {10.1145/3771557},
 	title        = {Targeted Deep Learning System Boundary Testing},
 	author       = {Oliver Weißl and Amr Abdellatif and Xingcheng Chen and Giorgi Merabishvili and Vincenzo Riccio and Severin Kacianka and Andrea Stocco},
@@ -925,6 +961,7 @@ extensive applications.}
 }
 
 @article{2025-Ricca-IST,
+	topics       = {studies},
 	doi          = {10.1016/j.infsof.2025.107799},
 	title        = {A Multi-Year Grey Literature Review on AI-assisted Test Automation},
 	author       = {Filippo Ricca and Alessandro Marchetto and Andrea Stocco},
@@ -938,6 +975,7 @@ extensive applications.}
 }
 
 @article{2025-Sharifi-TOSEM,
+	topics       = {monitoring},
 	author       = {Sepehr Sharifi and Andrea Stocco and Lionel C. Briand},
 	title        = {System Safety Monitoring of Learned Components Using Temporal Metric Forecasting},
 	journal      = {ACM Transactions on Software Engineering and Methodology},
@@ -956,6 +994,7 @@ extensive applications.}
 }
 
 @inproceedings{2024-Lambertenghi-ICST,
+	topics       = {driving},
 	doi          = {10.1109/icst60714.2024.00024},
 	code         = {https://github.com/ast-fortiss-tum/I2I-quality-metrics-study},
 	author       = {Stefano Carlo Lambertenghi and Andrea Stocco},
@@ -1001,6 +1040,7 @@ reliable assessment of the sim2real gap mitigation.}
 }
 
 @inproceedings{2024-Grewal-ICST,
+	topics       = {driving,monitoring},
 	doi          = {10.1109/icst60714.2024.00016},
 	code         = {https://github.com/ast-fortiss-tum/misbehaviour-prediction-with-uncertainty-quantification},
 	author       = {Ruben Grewal and Paolo Tonella and Andrea Stocco},
@@ -1043,6 +1083,7 @@ mechanisms in deep neural network-based autonomous vehicles.}
 }
 
 @article{2024-Biagiola-EMSE,
+	topics       = {driving},
 	doi          = {10.1007/s10664-024-10458-4},
 	code         = {https://github.com/ast-fortiss-tum/maxitwo},
 	author       = {Matteo Biagiola and Andrea Stocco and Vincenzo Riccio and Paolo Tonella},
@@ -1079,6 +1120,7 @@ driving software.}
 }
 
 @inproceedings{2023-Ricca-QUATIC,
+	topics       = {studies},
 	doi          = {10.1007/978-3-031-43703-8_7},
 	author       = {Filippo Ricca and Alessandro Marchetto and Andrea Stocco},
 	title        = {A Retrospective Analysis of Grey Literature for AI-supported Test Automation},
@@ -1110,6 +1152,7 @@ supports different phases of TA and may have a broader outreach.}
 }
 
 @article{2023-Stocco-EMSE,
+	topics       = {driving},
 	doi          = {10.1007/s10664-023-10306-x},
 	author       = {Andrea Stocco and Brian Pulfer and Paolo Tonella},
 	title        = {{Model vs System Level Testing of Autonomous Driving Systems: A Replication and Extension Study}},
@@ -1142,6 +1185,7 @@ bibtex_show  = {true}
 }
 
 @inproceedings{2022-Stocco-ASE,
+	topics       = {driving,monitoring},
 	author       = {Andrea Stocco and Paulo J. Nunes and Marcelo d'Amorim and Paolo Tonella},
 	title        = {{ThirdEye}: Attention Maps for Safe Autonomous Driving Systems},
 	booktitle    = {Proceedings of the 37th IEEE/ACM International Conference on Automated Software Engineering},
@@ -1172,6 +1216,7 @@ bibtex_show  = {true}
 }
 
 @article{2022-Stocco-TSE,
+	topics       = {driving},
 	author       = {Andrea Stocco and Brian Pulfer and Paolo Tonella},
 	title        = {{Mind the Gap! A Study on the Transferability of Virtual vs Physical-world Testing of Autonomous Driving Systems}},
 	journal      = {IEEE Transactions on Software Engineering},
@@ -1198,6 +1243,7 @@ bibtex_show  = {true}
 }
 
 @article{2021-Stocco-JSEP,
+	topics       = {driving,monitoring},
 	author       = {Andrea Stocco and Paolo Tonella},
 	title        = {Confidence-driven Weighted Retraining for Predicting Safety-Critical Failures in Autonomous Driving Systems},
 	journal      = {Journal of Software: Evolution and Process},
@@ -1228,6 +1274,7 @@ bibtex_show  = {true}
 }
 
 @inproceedings{2021-Ricca-ICSTW,
+	topics       = {studies},
 	doi          = {10.1109/icstw52544.2021.00051},
 	author       = {Filippo Ricca and Alessandro Marchetto and Andrea Stocco},
 	title        = {AI-based Test Automation: A Grey Literature Analysis},
@@ -1257,6 +1304,7 @@ bibtex_show  = {true}
 }
 
 @inproceedings{2021-Jahangirova-ICST,
+	topics       = {driving},
 	doi          = {10.1109/icst49551.2021.00030},
 	author       = {Gunel Jahangirova and Andrea Stocco and Paolo Tonella},
 	title        = {Quality Metrics and Oracles for Autonomous Vehicles Testing},
@@ -1289,6 +1337,7 @@ bibtex_show  = {true}
 }
 
 @inproceedings{2021-Ricca-SOFSEM,
+	topics       = {web,studies},
 	doi          = {10.1007/978-3-030-67731-2_35},
 	author       = {Filippo Ricca and Andrea Stocco},
 	title        = {Web Test Automation: Insights from the Grey Literature},
@@ -1314,6 +1363,7 @@ bibtex_show  = {true}
 }
 
 @article{2020-Bajammal-TSE,
+	topics       = {studies},
 	author       = {Mohammad Bajammal and Andrea Stocco and Davood Mazinanian and Ali Mesbah},
 	title        = {{A Survey on the Use of Computer Vision to Improve Software Engineering Tasks}},
 	journal      = {IEEE Transactions on Software Engineering},
@@ -1330,6 +1380,7 @@ bibtex_show  = {true}
 }
 
 @inproceedings{2020-Stocco-GAUSS,
+	topics       = {monitoring},
 	author       = {Andrea Stocco and Paolo Tonella},
 	title        = {Towards Anomaly Detectors that Learn Continuously},
 	booktitle    = {Proceedings of the 31st International Symposium on Software Reliability Engineering Workshops},
@@ -1346,6 +1397,7 @@ bibtex_show  = {true}
 }
 
 @article{2020-Riccio-EMSE,
+	topics       = {dl,studies},
 	author       = {Vincenzo Riccio and Gunel Jahangirova and Andrea Stocco and Nargiz Humbatova and Michael Weiss and Paolo Tonella},
 	title        = {{Testing Machine Learning based Systems: A Systematic Mapping}},
 	journal      = {Empirical Software Engineering},
@@ -1372,6 +1424,7 @@ The most active research areas in MLS testing address automated scenario/input g
 }
 
 @article{2020-Gyimesi-STVR,
+	topics       = {web,studies},
 	author       = {P\'{e}ter Gyimesi and B\'{e}la Vancsics and Andrea Stocco and Davood Mazinanian and \'{A}rp\'{a}d Besz\'{e}des and Rudolf Ferenc and Ali Mesbah},
 	title        = {{BugJS}: A Benchmark and Taxonomy of JavaScript Bugs},
 	journal      = {Software Testing, Verification And Reliability},
@@ -1388,6 +1441,7 @@ month = {oct},
 }
 
 @inproceedings{2020-Stocco-ICSE,
+	topics       = {driving,monitoring},
 	author       = {Andrea Stocco and Michael Weiss and Marco Calzana and Paolo Tonella},
 	title        = {Misbehaviour Prediction for Autonomous Driving Systems},
 	booktitle    = {Proceedings of the 42nd International Conference on Software Engineering},
@@ -1406,6 +1460,7 @@ month = {oct},
 }
 
 @inproceedings{2020-Humbatova-ICSE,
+	topics       = {dl,studies},
 	author       = {Nargiz Humbatova and Gunel Jahangirova and Gabriele Bavota and Vincenzo Riccio and Andrea Stocco and Paolo Tonella},
 	title        = {Taxonomy of Real Faults in Deep Learning Systems},
 	booktitle    = {Proceedings of the 42nd International Conference on Software Engineering},
@@ -1424,6 +1479,7 @@ abstract = {The growing application of deep neural networks in safety-critical d
 }
 
 @inproceedings{2020-Yandrapally-ICSE,
+	topics       = {web},
 	author       = {Rahulkrishna Yandrapally and Andrea Stocco and Ali Mesbah},
 	title        = {Near-Duplicate Detection in Web App Model Inference},
 	booktitle    = {Proceedings of the 42nd International Conference on Software Engineering},
@@ -1440,6 +1496,7 @@ abstract = {The growing application of deep neural networks in safety-critical d
 }
 
 @inproceedings{2020-Biagiola-ICST,
+	topics       = {web},
 	author       = {Matteo Biagiola and Andrea Stocco and Filippo Ricca and Paolo Tonella},
 	title        = {Dependency-Aware Web Test Generation},
 	booktitle    = {Proceedings of the 13th IEEE International Conference on Software Testing, Verification and Validation},
@@ -1456,6 +1513,7 @@ abstract = {The growing application of deep neural networks in safety-critical d
 }
 
 @inproceedings{2019-Stocco-Proweb,
+	topics       = {web},
 	author       = {Stocco, Andrea},
 	title        = {How Artificial Intelligence Can Improve Web Development and Testing},
 	booktitle    = {Companion of the 3rd International Conference on Art, Science, and Engineering of Programming},
@@ -1479,6 +1537,7 @@ abstract = {The growing application of deep neural networks in safety-critical d
 }
 
 @inproceedings{2019-Biagiola-FSE-Diversity,
+	topics       = {web},
 	author       = {Matteo Biagiola and Andrea Stocco and Filippo Ricca and Paolo Tonella},
 	title        = {Diversity-based Web Test Generation},
 	booktitle    = {Proceedings of the 27th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering},
@@ -1495,6 +1554,7 @@ abstract = {The growing application of deep neural networks in safety-critical d
 }
 
 @inproceedings{2019-Biagiola-FSE-Dependencies,
+	topics       = {web},
 	author       = {Matteo Biagiola and Andrea Stocco and Ali Mesbah and Filippo Ricca and Paolo Tonella},
 	title        = {Web Test Dependency Detection},
 	booktitle    = {Proceedings of the 27th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering},
@@ -1511,6 +1571,7 @@ abstract = {The growing application of deep neural networks in safety-critical d
 }
 
 @inproceedings{2019-Gyimesi-ICST,
+	topics       = {web,studies},
 	author       = {P\'{e}ter Gyimesi and B\'{e}la Vancsics and Andrea Stocco and Davood Mazinanian and \'{A}rp\'{a}d Besz\'{e}des and Rudolf Ferenc and Ali Mesbah},
 	title        = {{BugJS}: A Benchmark of JavaScript Bugs},
 	booktitle    = {Proceedings of the 12th IEEE International Conference on Software Testing, Verification and Validation},
@@ -1527,6 +1588,7 @@ abstract = {The growing application of deep neural networks in safety-critical d
 }
 
 @article{2019-Ricca-Advances,
+	topics       = {web},
 	author       = {Filippo Ricca and Maurizio Leotta and Andrea Stocco},
 	title        = {{Three Open Problems in the Context of E2E Web Testing and a Vision: NEONATE}},
 	journal       = {Advances in Computers},
@@ -1546,6 +1608,7 @@ bibtex_show={true}
 }
 
 @inproceedings{2018-Stocco-FSE-demo,
+	topics       = {web},
 	code         = {https://github.com/saltlab/Vista},
 	author       = {Andrea Stocco and Rahulkrishna Yandrapally and Ali Mesbah},
 	title        = {{VISTA}: Web Test Repair Using Computer Vision},
@@ -1563,6 +1626,7 @@ bibtex_show={true}
 }
 
 @inproceedings{2018-Stocco-FSE,
+	topics       = {web},
 	author       = {Andrea Stocco and Rahulkrishna Yandrapally and Ali Mesbah},
 	title        = {Visual Web Test Repair},
 	booktitle    = {Proceedings of the 26th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering},
@@ -1579,6 +1643,7 @@ bibtex_show={true}
 }
 
 @inproceedings{2018-Arash-ICSE,
+	topics       = {web},
 	author       = {Arash Vahabzadeh and Andrea Stocco and Ali Mesbah},
 	title        = {Fine-Grained Test Minimization},
 	booktitle    = {Proceedings of the 40th ACM/IEEE International Conference on Software Engineering},
@@ -1614,6 +1679,7 @@ and fault detection capability.}
 }
 
 @article{2018-Leotta-STVR,
+	topics       = {web},
 	author       = {Maurizio Leotta and Andrea Stocco and Filippo Ricca and Paolo Tonella},
 	journal      = {Software Testing, Verification And Reliability},
 	publisher    = {John Wiley & Sons},
@@ -1642,6 +1708,7 @@ locators and by 63% w.r.t. Selenium IDE locators.}
 }
 
 @phdthesis{phdthesis,
+	topics       = {web},
 	author       = {Andrea Stocco},
 	title        = {Automatic page object generation to support {E2E} testing of web applications},
 	school       = {Universit{\`a} degli Studi di Genova},
@@ -1650,6 +1717,7 @@ locators and by 63% w.r.t. Selenium IDE locators.}
 }
 
 @article{2017-Stocco-SQJ,
+	topics       = {web},
 	author       = {Stocco, Andrea and Leotta, Maurizio and Ricca, Filippo and Tonella, Paolo},
 	title        = {{APOGEN: Automatic Page Object Generator for Web Testing}},
 	journal      = {Software Quality journal},
@@ -1670,6 +1738,7 @@ locators and by 63% w.r.t. Selenium IDE locators.}
 }
 
 @article{2016-Leotta-JSEP,
+	topics       = {web},
 	author       = {Maurizio Leotta and Andrea Stocco and Filippo Ricca and Paolo Tonella},
 	journal      = {Journal of Software: Evolution and Process},
 	pages        = {177--204},
@@ -1690,6 +1759,7 @@ In this work, we present Robula+, a novel algorithm able to generate robust XPat
 }
 
 @inproceedings{2016-Stocco-ICWE,
+	topics       = {web},
 	author       = {Andrea Stocco and Maurizio Leotta and Filippo Ricca and Paolo Tonella},
 	booktitle    = {Proceedings of the 16th International Conference on Web Engineering},
 	pages        = {132--151},
@@ -1719,6 +1789,7 @@ assertion definition corresponds to useful behavioural abstractions.}
 }
 
 @inproceedings{2016-Stocco-ICWE-demo,
+	topics       = {web},
 	author       = {Andrea Stocco and Maurizio Leotta and Filippo Ricca and Paolo Tonella},
 	booktitle    = {Proceedings of the 16th International Conference on Web Engineering},
 	pages        = {533--537},
@@ -1740,6 +1811,7 @@ static analysis, to automatically generate Java page objects for web application
 }
 
 @inproceedings{2016-Hammoudi-FSE,
+	topics       = {web},
 	author       = {Mouna Hammoudi and Gregg Rothermel and Andrea Stocco},
 	booktitle    = {Proceedings of the 24th ACM SIGSOFT International Symposium on the Foundations of Software Engineering},
 	pages        = {751--762},
@@ -1764,6 +1836,7 @@ effective than a coarse-grained approach (209% overall), while maintaining an ac
 }
 
 @inproceedings{2015-Stocco-AST,
+	topics       = {web},
 	author       = {Andrea Stocco and Maurizio Leotta and Filippo Ricca and Paolo Tonella},
 	booktitle    = {Proceedings of the 10th IEEE/ACM International Workshop on Automation of Software Test},
 	pages        = {70--74},
@@ -1780,6 +1853,7 @@ effective than a coarse-grained approach (209% overall), while maintaining an ac
 }
 
 @inproceedings{2015-Leotta-SBST,
+	topics       = {web},
 	author       = {Maurizio Leotta and Andrea Stocco and Filippo Ricca and Paolo Tonella},
 	booktitle    = {Proceedings of the 8th International Workshop on Search-Based Software Testing},
 	pages        = {36--39},
@@ -1797,6 +1871,7 @@ effective than a coarse-grained approach (209% overall), while maintaining an ac
 }
 
 @inproceedings{2015-Leotta-ICST,
+	topics       = {web},
 	author       = {Maurizio Leotta and Andrea Stocco and Filippo Ricca and Paolo Tonella},
 	booktitle    = {Proceedings of the 8th IEEE International Conference on Software Testing, Verification and Validation},
 	pages        = {1--10},
@@ -1813,6 +1888,7 @@ effective than a coarse-grained approach (209% overall), while maintaining an ac
 }
 
 @inproceedings{2015-Leotta-SAC,
+	topics       = {web},
 	author       = {Maurizio Leotta and Andrea Stocco and Filippo Ricca and Paolo Tonella},
 	booktitle    = {Proceedings of the 30th ACM/SIGAPP Symposium on Applied Computing},
 	pages        = {775–782},
@@ -1829,6 +1905,7 @@ effective than a coarse-grained approach (209% overall), while maintaining an ac
 }
 
 @inproceedings{2014-Stocco-SCAM-demo,
+	topics       = {web},
 	author       = {Andrea Stocco and Maurizio Leotta and Filippo Ricca and Paolo Tonella},
 	booktitle    = {Proceedings of the 14th International Working Conference on Source Code Analysis and Manipulation},
 	pages        = {65--70},
@@ -1845,6 +1922,7 @@ effective than a coarse-grained approach (209% overall), while maintaining an ac
 }
 
 @inproceedings{2014-Leotta-WoSAR,
+	topics       = {web},
 	author       = {Maurizio Leotta and Andrea Stocco and Filippo Ricca and Paolo Tonella},
 	booktitle    = {Proceedings of the 25th International Symposium on Software Reliability Engineering Workshops},
 	pages        = {449--454},
@@ -1861,6 +1939,7 @@ effective than a coarse-grained approach (209% overall), while maintaining an ac
 }
 
 @inproceedings{2013-Ricca-WSE,
+	topics       = {web},
 	author       = {Filippo Ricca and Maurizio Leotta and Andrea Stocco and Diego Clerissi and Paolo Tonella},
 	booktitle    = {Proceedings of the 15th International Symposium on Web Systems Evolution},
 	pages        = {39--44},
