@@ -47,6 +47,7 @@ nav_order: 7
 
 #### Organizing Committee
 
++ 2028: [FSE 2028](https://conf.researchr.org/committee/fse-2028/fse-2028-organizing-committee) (Co-Chair &#8226; New Ideas and Vision Track)
 + 2026: [ASE 2026](https://conf.researchr.org/committee/ase-2026/ase-2026-organizing-committee) (Area Chair &#8226; Research Track, Program Chair &#8226; Student Research Competition)
 + 2025: [ICST 2025](https://conf.researchr.org/committee/icst-2025/icst-2025-papers-program-committee) (Program Chair &#8226; Doctoral Symposium)
 + 2024: [SCAM 2024](https://www.ieee-scam.org/2024/#org) (Program Chair &#8226; Research Track), [ESEC/FSE 2024](https://conf.researchr.org/committee/fse-2024/fse-2024-organizing-committee) (Social media Chair)
