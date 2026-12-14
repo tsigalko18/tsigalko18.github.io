@@ -463,6 +463,9 @@ ninja.data = [{
           section: "News",},{id: "news-man-technologist-i-joined-the-pc-of-ase-2027-research-track",
           title: ':man_technologist: I joined the PC of ASE 2027 (Research track)',
           description: "",
+          section: "News",},{id: "news-man-technologist-i-will-serve-as-new-ideas-and-vision-co-chair-of-fse-2028",
+          title: ':man_technologist: I will serve as New Ideas and Vision Co-Chair of FSE 2028!...',
+          description: "",
           section: "News",},{
         id: 'social-acm',
         title: 'ACM DL',
