@@ -71,6 +71,7 @@ nav_order: 7
 
 ##### Other Tracks
 
++ 2027: [ICST 2027](https://conf.researchr.org/committee/icst-2027/icst-2027-doctoral-symposium-program-committee) (Doctoral Symposium)
 + 2026: [ASE 2026](https://conf.researchr.org/track/ase-2026/ase-2026-industry-showcase) (Industry Showcase track), [ICSME 2026](https://conf.researchr.org/track/icsme-2026/icsme-2026-registered-reports) (Registered Reports Track), [ICST 2026](https://conf.researchr.org/committee/icst-2026/icst-2026-doctoral-symposium-program-committee) (Doctoral Symposium), [QUATIC 2026](https://2026.quatic.org/phd-symposium-sedes) (Doctoral Symposium)
 + 2025: [FORGE 2025](https://conf.researchr.org/track/forge-2025/forge-2025-benchmarking) (Data and Benchmarking Track)
 + 2024: [ICSE 2024](https://conf.researchr.org/track/icse-2024/icse-2024-demonstrations) (Program Chair &#8226; Demonstration Track), [ESEC/FSE 2024](https://2024.esec-fse.org/track/fse-2024-industry) (Industry Track)
