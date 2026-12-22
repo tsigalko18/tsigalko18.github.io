@@ -41,6 +41,7 @@ nav_order: 6
 
 #### Invited Talks & Guest Lectures
 
++ **2026** · *Beyond Benchmarks: Systematic Testing of LLM-Based Software Systems*. Winter school lecture (1 hour), [LLM Software Development Winter School 2026](https://llmsoftwaredev.github.io/2026/), TUM IAS, Munich, Germany
 + **2026** · *Testing of Autonomous Driving Systems: From Simulated to Real-world Environments*. Summer school lecture (3 hours), [ESSCaSS 2026](https://courses.cs.ut.ee/t/esscass2026/Main/CFP) – 23rd Estonian Summer School on Computer and Systems Science, Käsmu, Estonia
 + **2026** · *Testing of Autonomous Driving Systems: From Simulated to Real-world Environments*. Summer school lecture (1.5 hours), [SIESTA 2026](https://siesta.si.usi.ch) – 6th International Software Engineering Summer School, Madrid, Spain
 + **2026** · *Testing of Autonomous Driving Systems: From Simulated to Real-world Environments*. Guest lecture, ConVeY – Continuous Verification of Cyber-Physical Systems, LMU Munich, Germany
