@@ -9,7 +9,7 @@ nav_order: 4
 positions: []
 ---
 
-Thank you for your interest in joining the AST group. I receive many emails about positions, so please read this page before writing. **Emails that do not follow the instructions below will likely not get a reply.**
+Thank you for your interest in joining the AST group. I receive many emails about positions, so please read this page before writing. **Emails that do not follow the instructions below will likely not get a reply. Unsolicited emails will not be answered. Follow-ups will get your email address blacklisted.**
 
 #### Open Positions
 
@@ -47,4 +47,4 @@ Our seminars and practical courses are listed on the [teaching page](/teaching/)
 
 We host visiting PhD students who bring their own funding (e.g., from their home university or a scholarship) and whose research fits our themes. Email me with the subject line **[AST Visit] Your Name**, your CV, the planned period, and a short description of what you want to work on.
 
-I do not supervise remote internships.
+**I do not supervise remote internships.**
