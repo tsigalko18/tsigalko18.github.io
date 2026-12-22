@@ -14,6 +14,37 @@
   abstract     = {Simulation is widely used in the development and validation of automated driving systems (ADS) because it enables testing safety-critical behaviors without the risks and costs of onroad experimentation. During development, engineers often rely on different simulators: low-fidelity (LoFi) simulators support rapid prototyping and large-scale scenario exploration, while high-fidelity (HiFi) simulators provide realistic physics and perception modeling for reliable validation. However, integrating multiple simulators within the same testing workflow requires substantial engineering effort, and most pipelines therefore rely on a single simulator, limiting the ability to combine scalability with realism. In this paper, we present SimFusion, a multifidelity testing framework that dynamically orchestrates LoFi and HiFi simulations during test generation. SimFusion learns to predict whether simulations at different fidelity levels will agree on the criticality of a scenario. Scenarios likely to produce consistent outcomes are executed in fast LoFi simulation, while disagreement-prone cases are evaluated in HiFi simulation to ensure reliable failure detection. We evaluate SimFusion on two ADS stacks, Autoware Mini and the Frenetix motion planner, across four simulators: CARLA and BeamNG (HiFi) and CommonRoad and a ROS-based kinematic simulator (LoFi). SimFusion discovers more failures and achieves greater failure diversity than single-fidelity baselines while substantially reducing the number of HiFi simulations required. Our results show that multi-fidelity testing can improve both the effectiveness and scalability of system-level ADS validation, enabling faster testing cycles during system development and evolution.}
 }
 
+@inproceedings{2027-Sorokin-ICST,
+	topics       = {llm},
+	code         = {https://github.com/ast-fortiss-tum/LUNAR},
+	author       = {Lev Sorokin and Ivan Maloshtan and Txomin Trebino and Ken E. Friedl and Andrea Stocco},
+	title        = {{LUNAR}: Search-Based Generation of Multi-Turn Conversations through Intent-Level Abstractions},
+	booktitle    = {Proceedings of the 20th IEEE International Conference on Software Testing, Verification and Validation},
+	series       = {ICST '27},
+	publisher    = {IEEE},
+	pdf          = {2027-Sorokin-ICST.pdf},
+	pages        = {11 pages},
+	abbr         = {ICST},
+	year         = 2027,
+	bibtex_show  = {true},
+	abstract     = {Large language models are increasingly deployed in conversational systems to enable natural language interaction in domains such as navigation and in-vehicle assistance. However, testing these systems remains challenging because many failures emerge only across multiple dialogue turns, involving evolving user preferences, co-references, and stateful dialogue dynamics. To address this challenge, we present LUNAR, a search-based testing framework for multi-turn conversational LLM systems. LUNAR models conversations through user intents and formulates dialogue generation as a multi-objective optimization problem, enabling systematic exploration of dialogue trajectories that expose failure-inducing behaviors. We evaluate LUNAR on two representative conversational domains across four systems, including navigation and in-vehicle control, considering both open-source and industrial systems instantiated with multiple LLM configurations. Our results show that LUNAR consistently outperforms state-of-the-art approaches, identifying up to 7× more failure-inducing conversations.}
+}
+
+@inproceedings{2027-Merabishvili-ICST,
+	topics       = {llm},
+	author       = {Giorgi Merabishvili and Mohsen Esfandyari and Andrea Stocco and Marcelo d'Amorim},
+	title        = {{GlitchGuard}: Physics-Grounded Visual Property Testing for Video Games},
+	booktitle    = {Proceedings of the 20th IEEE International Conference on Software Testing, Verification and Validation},
+	series       = {ICST '27},
+	publisher    = {IEEE},
+	pdf          = {2027-Merabishvili-ICST.pdf},
+	pages        = {12 pages},
+	abbr         = {ICST},
+	year         = 2027,
+	bibtex_show  = {true},
+	abstract     = {Testing video games relies on labor-intensive manual inspection to catch visual bugs such as clipping, physics violations, and animation glitches. Vision-Language Models (VLMs) could automate it, yet without property guidance they lack a specification of correct behavior, causing them to miss bugs that deviate from expected physics but remain visually plausible. Our key insight is that visually distinct bugs across games and engines can violate the same physical property, which can then be encoded as a visual oracle. We propose GlitchGuard, a property-testing technique that augments VLM prompts with visual properties of correct gameplay whose violations signal bugs, with a catalog of 32 generic physics-grounded properties and 120 game-specific properties spanning 10 open-world titles. On 270 clips (135 buggy, 135 clean) from 10 games and seven VLMs of different sizes and architectures, the game-specific configuration improves recall on every model by 5.2–14.8 percentage points and precision, the fraction of bug reports whose description is correct, on every model (to 50.0–67.7%). Gemini 3.1 Pro reaches 65.9% recall, a 14.8-point improvement, and Gemini 2.5 Flash reaches 40.0%, surpassing the unguided Gemini 2.5 Pro baseline of 31.9% at 3.5× lower logged token cost per clip. Structured title-specific guidance thus improves detection across model scales without training or game-engine access and can be more cost-effective than using a larger unguided model.}
+}
+
 @misc{2026-Lambertenghi-arxiv,
 	topics       = {driving,studies},
   title        = {The Reality Gap in Automated Driving Systems Testing: Landscape, Challenges, and Research Directions},

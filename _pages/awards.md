@@ -20,6 +20,7 @@ nav_order: 6
 
 #### Grants
 
++ **2026** · German Research Foundation (DFG), *GEMMES: Generative Models for Quality Assurance of Autonomous Systems* (Lead Agency procedure, project no. 592638580, 36 months) · €337,452 as PI
 + **2026** · Bavarian State Ministry of Economic Affairs (StMWi), *Künstliche Intelligenz – Data Science* programme (DIK-2508-0003) · €900,000 total, €300,000 as PI
 + **2023** · TUM Global Incentive Fund · $10,000
 
@@ -28,12 +29,6 @@ nav_order: 6
 + **2023** · Member of the [Board of Distinguished Reviewers](https://dl.acm.org/journal/tosem/distinguished-reviewers-board) and the Board of Replicated Computational Results Distinguished Reviewers, ACM TOSEM
 + **2023** · [Distinguished Reviewer](/assets/pdf/tosem-distinguished-reviewer-stocco.pdf), ACM Transactions on Software Engineering and Methodology
 + **2023** · [Distinguished Reviewer](https://www.computer.org/csdl/journal/ts/2024/03/10473612/1VpY3MI1v4k), IEEE Transactions on Software Engineering (top 7% of contributors)
-
-#### Travel Grants & Scholarships
-
-+ **2016** · ACM SIGSOFT CAPS travel award to attend FSE 2016 · $1,000
-+ **2014** · ACM SIGSOFT travel grant to attend SCAM 2014 · $150
-+ **2010** · Erasmus scholarship, Tallinn University of Technology and University of Tartu · €4,500
 
 #### Keynotes
 

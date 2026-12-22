@@ -45,7 +45,7 @@ Current research themes:
 * **Testing autonomous driving systems** :oncoming_automobile: — multi-fidelity and simulation-based testing, simulator ensembles, the sim-to-real gap, real-world perturbation testing [ICSE 2027, ASE 2026, EMSE 2026, ICSE 2025, ASE 2025, ICST 2025]
 * **Misbehaviour prediction and runtime monitoring** :crystal_ball: — forecasting failures of learned components before they happen [ICSE 2026, TOSEM 2025, ICST 2024, ICSE 2020]
 * **Test generation for deep learning** :brain: — generative, feature-aware, and XAI-guided test input generation [TOSEM 2026, EMSE 2026, TOSEM 2025, ICST 2025]
-* **Testing LLM-based applications** :speech_balloon: — search-based testing of LLM apps, vision-language models, and in-car conversational assistants [SANER 2026, ESEM 2026, JSS 2026, ITSC 2026]
+* **Testing LLM-based applications** :speech_balloon: — search-based testing of LLM apps and multi-turn conversational systems, in-car conversational assistants, and vision-language models as visual oracles for video games [ICST 2027a, ICST 2027b, SANER 2026, ESEM 2026, JSS 2026, ITSC 2026]
 * **AI for web testing and code** :globe_with_meridians: — LLM-based page object generation, web element relocalization, code translation, and secure code assessment [ICST 2026a, ICST 2026b, EMSE 2026, ICSEW 2026]
 
 <!-- Earlier topics:
