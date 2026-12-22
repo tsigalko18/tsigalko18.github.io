@@ -37,8 +37,8 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/teaching/";
           },
-        },{id: "nav-awards-amp-talks",
-          title: "awards &amp; talks",
+        },{id: "nav-awards-grants-amp-talks",
+          title: "awards, grants &amp; talks",
           description: "Awards, grants, and invited talks.",
           section: "Navigation",
           handler: () => {
@@ -381,6 +381,9 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-pushpin-the-paper-misbehaviour-forecasting-for-focused-autonomous-driving-systems-testing-has-been-accepted-for-publication-at-icse-2026",
           title: ':pushpin: The paper Misbehaviour Forecasting for Focused Autonomous Driving Systems Testing has been...',
+          description: "",
+          section: "News",},{id: "news-moneybag-our-project-river-resilient-infrastructure-for-virtualization-energy-generation-and-predictive-maintenance-has-been-funded-by-the-stmwi",
+          title: ':moneybag: Our project RIVER: Resilient Infrastructure for Virtualization, Energy Generation and Predictive Maintenance...',
           description: "",
           section: "News",},{id: "news-pushpin-the-paper-foundation-models-in-autonomous-driving-a-survey-on-scenario-generation-and-scenario-analysis-has-been-accepted-for-publication-in-the-ieee-open-journal-of-intelligent-transportation-systems",
           title: ':pushpin: The paper Foundation Models in Autonomous Driving: A Survey on Scenario Generation...',
