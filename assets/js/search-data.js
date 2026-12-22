@@ -466,6 +466,9 @@ ninja.data = [{
           section: "News",},{id: "news-man-technologist-i-will-serve-as-new-ideas-and-vision-co-chair-of-fse-2028",
           title: ':man_technologist: I will serve as New Ideas and Vision Co-Chair of FSE 2028!...',
           description: "",
+          section: "News",},{id: "news-pushpin-pushpin-two-papers-accepted-for-icst-2027-research-papers-track",
+          title: ':pushpin: :pushpin: Two papers accepted for ICST 2027 (Research Papers Track)!',
+          description: "",
           section: "News",},{
         id: 'social-acm',
         title: 'ACM DL',
