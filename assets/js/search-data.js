@@ -469,6 +469,9 @@ ninja.data = [{
           section: "News",},{id: "news-pushpin-pushpin-two-papers-accepted-for-icst-2027-research-papers-track",
           title: ':pushpin: :pushpin: Two papers accepted for ICST 2027 (Research Papers Track)!',
           description: "",
+          section: "News",},{id: "news-moneybag-our-project-gemmes-generative-models-for-quality-assurance-of-autonomous-systems-has-been-funded-by-the-german-research-foundation-dfg-within-the-dfg-fnr-weave-programme-with-luxembourg-1-033-855-total-over-36-months",
+          title: ':moneybag: Our project GEMMES: Generative Models for Quality Assurance of Autonomous Systems has...',
+          description: "",
           section: "News",},{
         id: 'social-acm',
         title: 'ACM DL',
