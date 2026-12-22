@@ -27,7 +27,7 @@ We regularly supervise BSc and MSc theses on testing AI-enabled systems and AI f
 + **2018** · *Approaches and tools for automated E2E testing of web applications*. CPEN 400A Building Modern Web Applications, University of British Columbia
 + **2017** · *Approaches and tools for automated E2E testing of web applications*. EECE 514 Software Verification and Testing, University of British Columbia
 
-More recent guest lectures are listed under [awards & talks](/awards/).
+More recent guest lectures are listed under [awards, grants & talks](/awards/).
 
 #### Teaching Assistance
 

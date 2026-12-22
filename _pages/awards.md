@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /awards/
-title: awards & talks
+title: awards, grants & talks
 description: Awards, grants, and invited talks.
 nav: true
 nav_order: 6
@@ -21,7 +21,7 @@ nav_order: 6
 #### Grants
 
 + **2026** · German Research Foundation (DFG), *GEMMES: Generative Models for Quality Assurance of Autonomous Systems* (DFG–FNR Weave programme with Luxembourg, project no. 592638580, 36 months) · €1,033,855 total, €337,452 as PI
-+ **2026** · Bavarian State Ministry of Economic Affairs (StMWi), *Künstliche Intelligenz – Data Science* programme (DIK-2508-0003) · €900,000 total, €300,000 as PI
++ **2025** · Bavarian State Ministry of Economic Affairs (StMWi), *RIVER: Resilient Infrastructure for Virtualization, Energy Generation and Predictive Maintenance* (Künstliche Intelligenz – Data Science programme, project no. DIK-2508-0003) · €900,000 total, €300,000 as PI
 + **2023** · TUM Global Incentive Fund · $10,000
 
 #### Recognitions
